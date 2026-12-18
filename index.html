@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>Tejaswini Patil — CS &amp; AI Engineer | ML Enthusiast</title>
+    <meta
+      name="description"
+      content="Tejaswini Mallikarjun Patil — CS &amp; AI undergrad and Software Engineer Intern in Mysore building end-to-end ML, deep learning, and computer vision systems."
+    />
+    <meta
+      name="keywords"
+      content="Tejaswini Patil, Machine Learning, Computer Vision, U-Net, Python, Flask, Docker, Portfolio"
+    />
+    <meta name="author" content="Tejaswini Mallikarjun Patil" />
+    <link rel="canonical" href="https://tejaswini-mallikarjun-patil.github.io/pp/" />
+
+    <!-- Emoji Favicon -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>"
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tejaswini-mallikarjun-patil.github.io/pp/" />
+    <meta property="og:title" content="Tejaswini Patil — CS &amp; AI Engineer | ML Enthusiast" />
+    <meta
+      property="og:description"
+      content="Tejaswini Mallikarjun Patil — CS &amp; AI undergrad and Software Engineer Intern in Mysore building end-to-end ML, deep learning, and computer vision systems."
+    />
+    <meta property="og:image" content="./profile.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://tejaswini-mallikarjun-patil.github.io/pp/" />
+    <meta name="twitter:title" content="Tejaswini Patil — CS &amp; AI Engineer | ML Enthusiast" />
+    <meta
+      name="twitter:description"
+      content="Tejaswini Mallikarjun Patil — CS &amp; AI undergrad and Software Engineer Intern in Mysore building end-to-end ML, deep learning, and computer vision systems."
+    />
+    <meta name="twitter:image" content="./profile.png" />
+
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('tp-portfolio-theme');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', saved);
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+            document.documentElement.setAttribute('data-theme', 'light');
+          } else {
+            document.documentElement.setAttribute('data-theme', 'dark');
+          }
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

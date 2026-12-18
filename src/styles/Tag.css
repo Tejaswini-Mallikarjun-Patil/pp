@@ -1,0 +1,25 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.34rem 0.72rem;
+  border-radius: var(--radius-full);
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--border-subtle);
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.tag:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+.tag--badge {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.25rem 0.68rem;
+  border-color: var(--border-strong);
+}
