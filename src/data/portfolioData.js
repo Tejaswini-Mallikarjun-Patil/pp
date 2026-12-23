@@ -118,17 +118,31 @@ export const portfolioData = {
 
   experience: {
     eyebrow: '03 / Experience',
-    title: 'Experience',
+    title: "Where I've worked",
     items: [
       {
         role: 'Software Engineer Intern',
-        company: 'Wizzybox Private Limited, Mysore (On-site)',
+        company: 'Wizzybox Private Limited',
+        badge: 'CURRENT',
         period: 'Sep 2026 – Dec 2026',
+        location: 'Mysore, India (On-site)',
         bullets: [
           'Developed, tested and debugged software features with the engineering team in an Agile workflow',
           'Built and integrated REST APIs in Python (Flask/FastAPI); used Git for version control and code reviews',
           'Collaborated with team members to document work and deliver tasks on schedule',
         ],
+        tags: ['Python', 'Flask', 'FastAPI', 'REST APIs', 'Git'],
+      },
+      {
+        role: 'Trainee Software Engineer',
+        company: 'Ethnotech Academic Solutions Pvt Ltd',
+        badge: '',
+        period: 'Aug 2026 – Nov 2028',
+        location: 'Mysore, India (On-site)',
+        bullets: [
+          'Worked across Data Science, Machine Learning (ML), Deep Learning (DL), and Natural Language Processing (NLP) domains',
+        ],
+        tags: ['Data Science', 'Machine Learning', 'Deep Learning', 'NLP'],
       },
     ],
   },
