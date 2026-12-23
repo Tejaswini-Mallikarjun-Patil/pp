@@ -3,7 +3,7 @@
 }
 
 .section-eyebrow {
-  display: inline-block;
+  display: block;
   font-family: var(--font-mono);
   font-size: 0.78rem;
   font-weight: 600;
