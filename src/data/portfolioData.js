@@ -128,10 +128,10 @@ export const portfolioData = {
         location: 'Mysore, India (On-site)',
         bullets: [
           'Developed, tested and debugged software features with the engineering team in an Agile workflow',
-          'Built and integrated REST APIs in Python (Flask/FastAPI); used Git for version control and code reviews',
+          'Built and integrated REST APIs in Python and Django; used Git for version control and code reviews',
           'Collaborated with team members to document work and deliver tasks on schedule',
         ],
-        tags: ['Python', 'Flask', 'FastAPI', 'REST APIs', 'Git'],
+        tags: ['Python', 'Django', 'REST APIs', 'Git'],
       },
       {
         role: 'Trainee Software Engineer',
